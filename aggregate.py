@@ -5,7 +5,7 @@
 2. The mean order size was $409.32, which was 182.3% higher than the median order size of $144.99, indicating that a few large orders made the distribution right-skewed.
 3. Making sure my charts are built correct was the hardest part but I think I started getting the hang of it towards the end.
 """
-
+# AI Disclosure: Used AI as an explainer in exercise 2 and 3 with various portions that I kept getting the same error over and over.
 import pandas as pd
 
 import pandas as pd
